@@ -39,3 +39,23 @@ date,strategy,rank,ticker,company,sector,score,price,rules
 2026-11-13,magic,8,DIRR3,DIRECIONAL ENGENHARIA SA,"Construção Civil, Mat. Constr. e Decoração",61.36,9.53,876ebe1a
 2026-11-13,magic,9,CMIN3,CSN MINERAÇÃO S.A,Extração Mineral,52.34,4.64,876ebe1a
 2026-11-13,magic,10,SEER3,SER EDUCACIONAL S.A.,Educação,70.99,11.26,876ebe1a
+2026-11-23,composite,1,RIAA3,GUARARAPES CONFECÇÕES,Têxtil e Vestuário,89.27,5.71,876ebe1a
+2026-11-23,composite,2,JHSF3,JHSF,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",83.96,9.61,876ebe1a
+2026-11-23,composite,3,PETR4,PETROBRAS,Petróleo e Gás,78.5,41.3,876ebe1a
+2026-11-23,composite,4,MOVI3,MOVIDA PARTICIPAÇÕES S.A.,Serviços Transporte e Logística,75.88,5.81,876ebe1a
+2026-11-23,composite,5,UGPA3,ULTRAPAR PARTICIPAÇÕES SA,Emp. Adm. Part. - Petróleo e Gás,75.06,31.57,876ebe1a
+2026-11-23,composite,6,TGMA3,TEGMA GESTÃO LOGÍSTICA SA,Serviços Transporte e Logística,74.43,31.91,876ebe1a
+2026-11-23,composite,7,LOGG3,LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES S.A.,"Construção Civil, Mat. Constr. e Decoração",74.15,19.46,876ebe1a
+2026-11-23,composite,8,INTB3,INTELBRAS S.A.,Comércio (Atacado e Varejo),73.58,14.46,876ebe1a
+2026-11-23,composite,9,SEER3,SER EDUCACIONAL S.A.,Educação,73.48,10.39,876ebe1a
+2026-11-23,composite,10,TEND3,CONSTRUTORA TENDA S/A,"Construção Civil, Mat. Constr. e Decoração",73.3,14.87,876ebe1a
+2026-11-23,magic,1,TEND3,CONSTRUTORA TENDA S/A,"Construção Civil, Mat. Constr. e Decoração",73.3,14.87,876ebe1a
+2026-11-23,magic,2,RIAA3,GUARARAPES CONFECÇÕES,Têxtil e Vestuário,89.27,5.71,876ebe1a
+2026-11-23,magic,3,CVCB3,CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS SA,Hospedagem e Turismo,37.82,0.72,876ebe1a
+2026-11-23,magic,4,CEAB3,C&A MODAS LTDA,Têxtil e Vestuário,62.53,7.44,876ebe1a
+2026-11-23,magic,5,CURY3,CURY CONSTRUTORA E INCORPORADORA S.A.,"Construção Civil, Mat. Constr. e Decoração",64.99,25.4,876ebe1a
+2026-11-23,magic,6,PLPL3,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,"Construção Civil, Mat. Constr. e Decoração",64.3,4.17,876ebe1a
+2026-11-23,magic,7,SEER3,SER EDUCACIONAL S.A.,Educação,73.48,10.39,876ebe1a
+2026-11-23,magic,8,DIRR3,DIRECIONAL ENGENHARIA SA,"Construção Civil, Mat. Constr. e Decoração",61.87,8.94,876ebe1a
+2026-11-23,magic,9,LEVE3,MAHLE METAL LEVE,"Máquinas, Equipamentos, Veículos e Peças",66.38,30.57,876ebe1a
+2026-11-23,magic,10,JHSF3,JHSF,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",83.96,9.61,876ebe1a
