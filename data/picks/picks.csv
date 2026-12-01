@@ -59,3 +59,23 @@ date,strategy,rank,ticker,company,sector,score,price,rules
 2026-11-23,magic,8,DIRR3,DIRECIONAL ENGENHARIA SA,"Construção Civil, Mat. Constr. e Decoração",61.87,8.94,876ebe1a
 2026-11-23,magic,9,LEVE3,MAHLE METAL LEVE,"Máquinas, Equipamentos, Veículos e Peças",66.38,30.57,876ebe1a
 2026-11-23,magic,10,JHSF3,JHSF,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",83.96,9.61,876ebe1a
+2026-11-30,composite,1,JHSF3,JHSF,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",83.33,10.93,876ebe1a
+2026-11-30,composite,2,PETR4,PETROBRAS,Petróleo e Gás,81.39,41.83,876ebe1a
+2026-11-30,composite,3,UGPA3,ULTRAPAR PARTICIPAÇÕES SA,Emp. Adm. Part. - Petróleo e Gás,80.89,32.68,876ebe1a
+2026-11-30,composite,4,RIAA3,GUARARAPES CONFECÇÕES,Têxtil e Vestuário,79.76,6.65,876ebe1a
+2026-11-30,composite,5,TGMA3,TEGMA GESTÃO LOGÍSTICA SA,Serviços Transporte e Logística,74.72,34.17,876ebe1a
+2026-11-30,composite,6,TEND3,CONSTRUTORA TENDA S/A,"Construção Civil, Mat. Constr. e Decoração",72.93,18.21,876ebe1a
+2026-11-30,composite,7,LOGG3,LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES S.A.,"Construção Civil, Mat. Constr. e Decoração",72.9,22.26,876ebe1a
+2026-11-30,composite,8,RECV3,PETRORECÔNCAVO S.A.,Emp. Adm. Part. - Petróleo e Gás,72.68,10.43,876ebe1a
+2026-11-30,composite,9,SEER3,SER EDUCACIONAL S.A.,Educação,72.68,13.0,876ebe1a
+2026-11-30,composite,10,INTB3,INTELBRAS S.A.,Comércio (Atacado e Varejo),71.18,16.93,876ebe1a
+2026-11-30,magic,1,TEND3,CONSTRUTORA TENDA S/A,"Construção Civil, Mat. Constr. e Decoração",72.93,18.21,876ebe1a
+2026-11-30,magic,2,RIAA3,GUARARAPES CONFECÇÕES,Têxtil e Vestuário,79.76,6.65,876ebe1a
+2026-11-30,magic,3,CVCB3,CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS SA,Hospedagem e Turismo,34.56,0.92,876ebe1a
+2026-11-30,magic,4,CEAB3,C&A MODAS LTDA,Têxtil e Vestuário,59.99,9.17,876ebe1a
+2026-11-30,magic,5,PLPL3,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,"Construção Civil, Mat. Constr. e Decoração",64.41,4.88,876ebe1a
+2026-11-30,magic,6,CURY3,CURY CONSTRUTORA E INCORPORADORA S.A.,"Construção Civil, Mat. Constr. e Decoração",67.7,28.86,876ebe1a
+2026-11-30,magic,7,SEER3,SER EDUCACIONAL S.A.,Educação,72.68,13.0,876ebe1a
+2026-11-30,magic,8,JHSF3,JHSF,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",83.33,10.93,876ebe1a
+2026-11-30,magic,9,DIRR3,DIRECIONAL ENGENHARIA SA,"Construção Civil, Mat. Constr. e Decoração",63.38,10.17,876ebe1a
+2026-11-30,magic,10,UGPA3,ULTRAPAR PARTICIPAÇÕES SA,Emp. Adm. Part. - Petróleo e Gás,80.89,32.68,876ebe1a
