@@ -979,73 +979,73 @@ date,strategy,rank,ticker,company,sector,metric,period_return
 2025-05-02,composite_bottom,8,RAIZ4,RAÍZEN S.A.,Comércio (Atacado e Varejo),22.3485,-0.745946
 2025-05-02,composite_bottom,9,AURE3,AUREN ENERGIA S.A,Energia Elétrica,23.6742,0.542825
 2025-05-02,composite_bottom,10,MRVE3,MRV ENGENHARIA,"Construção Civil, Mat. Constr. e Decoração",24.2424,0.136054
-2026-05-04,composite,1,RIAA3,GUARARAPES CONFECÇÕES,Têxtil e Vestuário,88.6628,-0.343021
-2026-05-04,composite,2,LAVV3,LAVVI EMPREENDIMENTOS IMOBILIÁRIOS S.A,"Construção Civil, Mat. Constr. e Decoração",82.3643,-0.341812
-2026-05-04,composite,3,MDNE3,MOURA DUBEUX,"Construção Civil, Mat. Constr. e Decoração",81.363,-0.372759
-2026-05-04,composite,4,JHSF3,JHSF,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",79.845,-0.140775
-2026-05-04,composite,5,CURY3,CURY CONSTRUTORA E INCORPORADORA S.A.,"Construção Civil, Mat. Constr. e Decoração",75.0323,0.0236934
-2026-05-04,composite,6,CYRE3,CYRELA BRAZIL REALTY S.A.,"Construção Civil, Mat. Constr. e Decoração",74.5155,-0.115591
-2026-05-04,composite,7,LOGG3,LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES S.A.,"Construção Civil, Mat. Constr. e Decoração",73.6757,-0.045831
-2026-05-04,composite,8,EVEN3,EVEN,"Construção Civil, Mat. Constr. e Decoração",71.8346,-0.387945
-2026-05-04,composite,9,VULC3,VULCABRAS S/A.,Têxtil e Vestuário,71.77,-0.258126
-2026-05-04,composite,10,PETR4,PETROBRAS,Petróleo e Gás,71.6408,-0.0454402
-2026-05-04,magic,1,RIAA3,GUARARAPES CONFECÇÕES,Têxtil e Vestuário,1,-0.343021
-2026-05-04,magic,2,PLPL3,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,"Construção Civil, Mat. Constr. e Decoração",2,-0.548571
-2026-05-04,magic,3,CVCB3,CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS SA,Hospedagem e Turismo,3,-0.651261
-2026-05-04,magic,4,JHSF3,JHSF,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",4,-0.140775
-2026-05-04,magic,5,CEAB3,C&A MODAS LTDA,Têxtil e Vestuário,5,-0.269955
-2026-05-04,magic,6,BEEF3,MINERVA S/A,Alimentos,6,-0.143216
-2026-05-04,magic,7,SEER3,SER EDUCACIONAL S.A.,Educação,7,-0.126331
-2026-05-04,magic,8,LEVE3,MAHLE METAL LEVE,"Máquinas, Equipamentos, Veículos e Peças",8,-0.0824383
-2026-05-04,magic,9,CURY3,CURY CONSTRUTORA E INCORPORADORA S.A.,"Construção Civil, Mat. Constr. e Decoração",9,0.0236934
-2026-05-04,magic,10,TGMA3,TEGMA GESTÃO LOGÍSTICA SA,Serviços Transporte e Logística,10,0.18794
-2026-05-04,value,1,GOAU4,METALÚRGICA GERDAU,Emp. Adm. Part. - Metalurgia e Siderurgia,95.7364,0.147548
-2026-05-04,value,2,POSI3,POSITIVO INFORMATICA SA,Comunicação e Informática,94.186,-0.262295
-2026-05-04,value,3,MYPK3,IOCHPE-MAXION,"Máquinas, Equipamentos, Veículos e Peças",93.7984,0.102041
-2026-05-04,value,4,MGLU3,MAGAZINE LUIZA SA,Comércio (Atacado e Varejo),93.7984,-0.02375
-2026-05-04,value,5,BHIA3,PONTO FRIO,Comércio (Atacado e Varejo),92.2481,-0.731225
-2026-05-04,value,6,ANIM3,ANIMA HOLDING S/A,Educação,91.4729,-0.348718
-2026-05-04,value,7,AZZA3,AZZAS 2154 S.A.,Têxtil e Vestuário,89.5349,-0.271854
-2026-05-04,value,8,RIAA3,GUARARAPES CONFECÇÕES,Têxtil e Vestuário,86.4341,-0.343021
-2026-05-04,value,9,SIMH3,SIMPAR S.A.,Serviços Transporte e Logística,86.4341,-0.454473
-2026-05-04,value,10,VTRU3,VITRU EDUCAÇÃO S.A.,Educação,86.0465,0.0608255
-2026-05-04,quality,1,CURY3,CURY CONSTRUTORA E INCORPORADORA S.A.,"Construção Civil, Mat. Constr. e Decoração",96.6408,0.0236934
-2026-05-04,quality,2,SAUD3,BRADSAÚDE S.A.,Serviços Médicos,95.8656,0.134196
-2026-05-04,quality,3,WEGE3,WEG SA,"Emp. Adm. Part. - Máqs., Equip., Veíc. e Peças",94.3152,0.161759
-2026-05-04,quality,4,PLPL3,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,"Construção Civil, Mat. Constr. e Decoração",92.2481,-0.548571
-2026-05-04,quality,5,B3SA3,B3,Bolsas de Valores/Mercadorias e Futuros,90.9561,-0.143806
-2026-05-04,quality,6,RIAA3,GUARARAPES CONFECÇÕES,Têxtil e Vestuário,89.9225,-0.343021
-2026-05-04,quality,7,CMIN3,CSN MINERAÇÃO S.A,Extração Mineral,89.4057,0.0108932
-2026-05-04,quality,8,LEVE3,MAHLE METAL LEVE,"Máquinas, Equipamentos, Veículos e Peças",88.8889,-0.0824383
-2026-05-04,quality,9,TGMA3,TEGMA GESTÃO LOGÍSTICA SA,Serviços Transporte e Logística,88.6305,0.18794
-2026-05-04,quality,10,TEND3,CONSTRUTORA TENDA S/A,"Construção Civil, Mat. Constr. e Decoração",88.3721,-0.371595
-2026-05-04,momentum,1,CSMG3,COPASA MG,"Saneamento, Serv. Água e Gás",100,0.0243433
-2026-05-04,momentum,2,CBAV3,COMPANHIA BRASILEIRA DE ALUMINIO,Extração Mineral,99.2248,0.0659134
-2026-05-04,momentum,3,SEER3,SER EDUCACIONAL S.A.,Educação,98.4496,-0.126331
-2026-05-04,momentum,4,FIQE3,UNIFIQUE TELECOMUNICAÇÕES S.A.,Emp. Adm. Part. - Telecomunicações,97.6744,-0.197006
-2026-05-04,momentum,5,MDNE3,MOURA DUBEUX,"Construção Civil, Mat. Constr. e Decoração",96.8992,-0.372759
-2026-05-04,momentum,6,TEND3,CONSTRUTORA TENDA S/A,"Construção Civil, Mat. Constr. e Decoração",96.124,-0.371595
-2026-05-04,momentum,7,MOVI3,MOVIDA PARTICIPAÇÕES S.A.,Serviços Transporte e Logística,95.3488,-0.47191
-2026-05-04,momentum,8,ALPA4,ALPARGATAS,Têxtil e Vestuário,94.5736,0.139219
-2026-05-04,momentum,9,DESK3,DESKTOP S.A,Telecomunicações,93.7984,0.0739929
-2026-05-04,momentum,10,JHSF3,JHSF,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",93.0233,-0.140775
-2026-05-04,income,1,RIAA3,GUARARAPES CONFECÇÕES,Têxtil e Vestuário,100,-0.343021
-2026-05-04,income,2,VULC3,VULCABRAS S/A.,Têxtil e Vestuário,99.2248,-0.258126
-2026-05-04,income,3,JSLG3,JSL S.A.,Serviços Transporte e Logística,98.4496,-0.132184
-2026-05-04,income,4,GRND3,GRENDENE SA,Têxtil e Vestuário,97.6744,-0.0861823
-2026-05-04,income,5,LAVV3,LAVVI EMPREENDIMENTOS IMOBILIÁRIOS S.A,"Construção Civil, Mat. Constr. e Decoração",96.8992,-0.341812
-2026-05-04,income,6,DIRR3,DIRECIONAL ENGENHARIA SA,"Construção Civil, Mat. Constr. e Decoração",96.124,-0.253135
-2026-05-04,income,7,UNIP6,UNIPAR CARBOCLORO S.A.,Petroquímicos e Borracha,95.3488,-0.179686
-2026-05-04,income,8,MBRF3,MARFRIG,Alimentos,94.5736,0.0138889
-2026-05-04,income,9,POMO4,MARCOPOLO,"Máquinas, Equipamentos, Veículos e Peças",93.7984,-0.391921
-2026-05-04,income,10,LOGG3,LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES S.A.,"Construção Civil, Mat. Constr. e Decoração",93.0233,-0.045831
-2026-05-04,composite_bottom,1,BIOM3,BIOMM SA,Farmacêutico e Higiene,7.8488,-0.2
-2026-05-04,composite_bottom,2,ONCO3,ONCOCLÍNICAS DO BRASIL SERVIÇOS MÉDICOS S.A.,Serviços Médicos,8.301,-0.477419
-2026-05-04,composite_bottom,3,TUPY3,TUPY,Metalurgia e Siderurgia,15.0517,0.417256
-2026-05-04,composite_bottom,4,CSAN3,COSAN SA INDUSTRIA E COMERCIO,"Agricultura (Açúcar, Álcool e Cana)",16.0853,-0.392157
-2026-05-04,composite_bottom,5,PRNR3,PRINER SERVIÇOS INDUSTRIAIS S.A.,"Construção Civil, Mat. Constr. e Decoração",22.7713,-0.269148
-2026-05-04,composite_bottom,6,LJQQ3,LOJAS QUERO-QUERO S.A.,Comércio (Atacado e Varejo),23.4496,-0.388889
-2026-05-04,composite_bottom,7,CASH3,MELIUZ S.A.,Comunicação e Informática,23.5465,-0.115207
-2026-05-04,composite_bottom,8,DXCO3,DEXCO S.A.,"Construção Civil, Mat. Constr. e Decoração",23.9664,-0.0692308
-2026-05-04,composite_bottom,9,CSNA3,CSN,Metalurgia e Siderurgia,24.4832,-0.388158
-2026-05-04,composite_bottom,10,LWSA3,LWSA S/A,Comunicação e Informática,25.0323,-0.14989
+2026-05-04,composite,1,RIAA3,GUARARAPES CONFECÇÕES,Têxtil e Vestuário,88.6628,-0.326919
+2026-05-04,composite,2,LAVV3,LAVVI EMPREENDIMENTOS IMOBILIÁRIOS S.A,"Construção Civil, Mat. Constr. e Decoração",82.3643,-0.287758
+2026-05-04,composite,3,MDNE3,MOURA DUBEUX,"Construção Civil, Mat. Constr. e Decoração",81.363,-0.317931
+2026-05-04,composite,4,JHSF3,JHSF,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",79.845,-0.0610357
+2026-05-04,composite,5,CURY3,CURY CONSTRUTORA E INCORPORADORA S.A.,"Construção Civil, Mat. Constr. e Decoração",75.0323,0.0287572
+2026-05-04,composite,6,CYRE3,CYRELA BRAZIL REALTY S.A.,"Construção Civil, Mat. Constr. e Decoração",74.5155,-0.0103047
+2026-05-04,composite,7,LOGG3,LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES S.A.,"Construção Civil, Mat. Constr. e Decoração",73.6757,-0.0456256
+2026-05-04,composite,8,EVEN3,EVEN,"Construção Civil, Mat. Constr. e Decoração",71.8346,-0.414922
+2026-05-04,composite,9,VULC3,VULCABRAS S/A.,Têxtil e Vestuário,71.77,-0.298917
+2026-05-04,composite,10,PETR4,PETROBRAS,Petróleo e Gás,71.6408,-0.119403
+2026-05-04,magic,1,RIAA3,GUARARAPES CONFECÇÕES,Têxtil e Vestuário,1,-0.326919
+2026-05-04,magic,2,PLPL3,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,"Construção Civil, Mat. Constr. e Decoração",2,-0.549524
+2026-05-04,magic,3,CVCB3,CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS SA,Hospedagem e Turismo,3,-0.621849
+2026-05-04,magic,4,JHSF3,JHSF,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",4,-0.0610357
+2026-05-04,magic,5,CEAB3,C&A MODAS LTDA,Têxtil e Vestuário,5,-0.227803
+2026-05-04,magic,6,BEEF3,MINERVA S/A,Alimentos,6,-0.0452261
+2026-05-04,magic,7,SEER3,SER EDUCACIONAL S.A.,Educação,7,0.0172109
+2026-05-04,magic,8,LEVE3,MAHLE METAL LEVE,"Máquinas, Equipamentos, Veículos e Peças",8,-0.0283853
+2026-05-04,magic,9,CURY3,CURY CONSTRUTORA E INCORPORADORA S.A.,"Construção Civil, Mat. Constr. e Decoração",9,0.0287572
+2026-05-04,magic,10,TGMA3,TEGMA GESTÃO LOGÍSTICA SA,Serviços Transporte e Logística,10,0.155157
+2026-05-04,value,1,GOAU4,METALÚRGICA GERDAU,Emp. Adm. Part. - Metalurgia e Siderurgia,95.7364,0.244051
+2026-05-04,value,2,POSI3,POSITIVO INFORMATICA SA,Comunicação e Informática,94.186,-0.194379
+2026-05-04,value,3,MYPK3,IOCHPE-MAXION,"Máquinas, Equipamentos, Veículos e Peças",93.7984,0.0979592
+2026-05-04,value,4,MGLU3,MAGAZINE LUIZA SA,Comércio (Atacado e Varejo),93.7984,0.505
+2026-05-04,value,5,BHIA3,PONTO FRIO,Comércio (Atacado e Varejo),92.2481,-0.70751
+2026-05-04,value,6,ANIM3,ANIMA HOLDING S/A,Educação,91.4729,-0.202564
+2026-05-04,value,7,AZZA3,AZZAS 2154 S.A.,Têxtil e Vestuário,89.5349,-0.276888
+2026-05-04,value,8,RIAA3,GUARARAPES CONFECÇÕES,Têxtil e Vestuário,86.4341,-0.326919
+2026-05-04,value,9,SIMH3,SIMPAR S.A.,Serviços Transporte e Logística,86.4341,-0.314059
+2026-05-04,value,10,VTRU3,VITRU EDUCAÇÃO S.A.,Educação,86.0465,0.151555
+2026-05-04,quality,1,CURY3,CURY CONSTRUTORA E INCORPORADORA S.A.,"Construção Civil, Mat. Constr. e Decoração",96.6408,0.0287572
+2026-05-04,quality,2,SAUD3,BRADSAÚDE S.A.,Serviços Médicos,95.8656,0.0796611
+2026-05-04,quality,3,WEGE3,WEG SA,"Emp. Adm. Part. - Máqs., Equip., Veíc. e Peças",94.3152,0.121003
+2026-05-04,quality,4,PLPL3,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,"Construção Civil, Mat. Constr. e Decoração",92.2481,-0.549524
+2026-05-04,quality,5,B3SA3,B3,Bolsas de Valores/Mercadorias e Futuros,90.9561,-0.0483534
+2026-05-04,quality,6,RIAA3,GUARARAPES CONFECÇÕES,Têxtil e Vestuário,89.9225,-0.326919
+2026-05-04,quality,7,CMIN3,CSN MINERAÇÃO S.A,Extração Mineral,89.4057,0.148148
+2026-05-04,quality,8,LEVE3,MAHLE METAL LEVE,"Máquinas, Equipamentos, Veículos e Peças",88.8889,-0.0283853
+2026-05-04,quality,9,TGMA3,TEGMA GESTÃO LOGÍSTICA SA,Serviços Transporte e Logística,88.6305,0.155157
+2026-05-04,quality,10,TEND3,CONSTRUTORA TENDA S/A,"Construção Civil, Mat. Constr. e Decoração",88.3721,-0.367948
+2026-05-04,momentum,1,CSMG3,COPASA MG,"Saneamento, Serv. Água e Gás",100,0.186492
+2026-05-04,momentum,2,CBAV3,COMPANHIA BRASILEIRA DE ALUMINIO,Extração Mineral,99.2248,0.0743879
+2026-05-04,momentum,3,SEER3,SER EDUCACIONAL S.A.,Educação,98.4496,0.0172109
+2026-05-04,momentum,4,FIQE3,UNIFIQUE TELECOMUNICAÇÕES S.A.,Emp. Adm. Part. - Telecomunicações,97.6744,0.0185034
+2026-05-04,momentum,5,MDNE3,MOURA DUBEUX,"Construção Civil, Mat. Constr. e Decoração",96.8992,-0.317931
+2026-05-04,momentum,6,TEND3,CONSTRUTORA TENDA S/A,"Construção Civil, Mat. Constr. e Decoração",96.124,-0.367948
+2026-05-04,momentum,7,MOVI3,MOVIDA PARTICIPAÇÕES S.A.,Serviços Transporte e Logística,95.3488,-0.390666
+2026-05-04,momentum,8,ALPA4,ALPARGATAS,Têxtil e Vestuário,94.5736,0.0925297
+2026-05-04,momentum,9,DESK3,DESKTOP S.A,Telecomunicações,93.7984,0.110743
+2026-05-04,momentum,10,JHSF3,JHSF,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",93.0233,-0.0610357
+2026-05-04,income,1,RIAA3,GUARARAPES CONFECÇÕES,Têxtil e Vestuário,100,-0.326919
+2026-05-04,income,2,VULC3,VULCABRAS S/A.,Têxtil e Vestuário,99.2248,-0.298917
+2026-05-04,income,3,JSLG3,JSL S.A.,Serviços Transporte e Logística,98.4496,0.00718391
+2026-05-04,income,4,GRND3,GRENDENE SA,Têxtil e Vestuário,97.6744,0.00666552
+2026-05-04,income,5,LAVV3,LAVVI EMPREENDIMENTOS IMOBILIÁRIOS S.A,"Construção Civil, Mat. Constr. e Decoração",96.8992,-0.287758
+2026-05-04,income,6,DIRR3,DIRECIONAL ENGENHARIA SA,"Construção Civil, Mat. Constr. e Decoração",96.124,-0.215517
+2026-05-04,income,7,UNIP6,UNIPAR CARBOCLORO S.A.,Petroquímicos e Borracha,95.3488,-0.167718
+2026-05-04,income,8,MBRF3,MARFRIG,Alimentos,94.5736,0.0177778
+2026-05-04,income,9,POMO4,MARCOPOLO,"Máquinas, Equipamentos, Veículos e Peças",93.7984,-0.417866
+2026-05-04,income,10,LOGG3,LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES S.A.,"Construção Civil, Mat. Constr. e Decoração",93.0233,-0.0456256
+2026-05-04,composite_bottom,1,BIOM3,BIOMM SA,Farmacêutico e Higiene,7.8488,-0.254667
+2026-05-04,composite_bottom,2,ONCO3,ONCOCLÍNICAS DO BRASIL SERVIÇOS MÉDICOS S.A.,Serviços Médicos,8.301,-0.6
+2026-05-04,composite_bottom,3,TUPY3,TUPY,Metalurgia e Siderurgia,15.0517,0.551627
+2026-05-04,composite_bottom,4,CSAN3,COSAN SA INDUSTRIA E COMERCIO,"Agricultura (Açúcar, Álcool e Cana)",16.0853,-0.247059
+2026-05-04,composite_bottom,5,PRNR3,PRINER SERVIÇOS INDUSTRIAIS S.A.,"Construção Civil, Mat. Constr. e Decoração",22.7713,-0.293959
+2026-05-04,composite_bottom,6,LJQQ3,LOJAS QUERO-QUERO S.A.,Comércio (Atacado e Varejo),23.4496,-0.144444
+2026-05-04,composite_bottom,7,CASH3,MELIUZ S.A.,Comunicação e Informática,23.5465,-0.124424
+2026-05-04,composite_bottom,8,DXCO3,DEXCO S.A.,"Construção Civil, Mat. Constr. e Decoração",23.9664,0.0230769
+2026-05-04,composite_bottom,9,CSNA3,CSN,Metalurgia e Siderurgia,24.4832,-0.373355
+2026-05-04,composite_bottom,10,LWSA3,LWSA S/A,Comunicação e Informática,25.0323,-0.0574869
