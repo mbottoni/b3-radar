@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "eligible": 133,
-  "earnings_yield": 0.12589095059338803,
-  "earnings_yield_agg": 0.13047432705623013,
-  "pe_agg": 9.708490157096772,
-  "dividend_yield": 0.03978230410977081,
-  "dividend_yield_agg": 0.05743173583338451,
+  "earnings_yield": 0.12738917237018269,
+  "earnings_yield_agg": 0.13184265813752666,
+  "pe_agg": 9.563552848657825,
+  "dividend_yield": 0.039806312742305366,
+  "dividend_yield_agg": 0.05807022908312279,
   "cdi": 0.13649989315282562,
   "ipca_12m": 0.04628360717970881,
   "real_cdi": 0.08622546062467484,
-  "cheaper_than": 0.9893048128342246,
+  "cheaper_than": 0.9946524064171123,
   "history_from": "2011-05-31",
   "history_median": 0.0796417
 }
