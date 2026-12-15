@@ -99,3 +99,23 @@ date,strategy,rank,ticker,company,sector,score,price,rules
 2026-12-07,magic,8,SEER3,SER EDUCACIONAL S.A.,Educação,72.31,12.1,876ebe1a
 2026-12-07,magic,9,JHSF3,JHSF,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",84.27,9.92,876ebe1a
 2026-12-07,magic,10,UGPA3,ULTRAPAR PARTICIPAÇÕES SA,Emp. Adm. Part. - Petróleo e Gás,76.38,30.89,876ebe1a
+2026-12-14,composite,1,JHSF3,JHSF,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",83.9,9.62,876ebe1a
+2026-12-14,composite,2,PETR4,PETROBRAS,Petróleo e Gás,82.89,39.55,876ebe1a
+2026-12-14,composite,3,RIAA3,GUARARAPES CONFECÇÕES,Têxtil e Vestuário,80.23,5.08,876ebe1a
+2026-12-14,composite,4,UGPA3,ULTRAPAR PARTICIPAÇÕES SA,Emp. Adm. Part. - Petróleo e Gás,76.94,30.5,876ebe1a
+2026-12-14,composite,5,SEER3,SER EDUCACIONAL S.A.,Educação,74.09,11.37,876ebe1a
+2026-12-14,composite,6,LOGG3,LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES S.A.,"Construção Civil, Mat. Constr. e Decoração",73.09,19.07,876ebe1a
+2026-12-14,composite,7,ALOS3,ALLOS S.A.,Emp. Adm. Part. - Comércio (Atacado e Varejo),72.87,26.67,876ebe1a
+2026-12-14,composite,8,ALLD3,ALLIED TECNOLOGIA S.A.,Comércio (Atacado e Varejo),72.4,7.33,876ebe1a
+2026-12-14,composite,9,RECV3,PETRORECÔNCAVO S.A.,Emp. Adm. Part. - Petróleo e Gás,72.21,8.99,876ebe1a
+2026-12-14,composite,10,INTB3,INTELBRAS S.A.,Comércio (Atacado e Varejo),71.65,16.0,876ebe1a
+2026-12-14,magic,1,TEND3,CONSTRUTORA TENDA S/A,"Construção Civil, Mat. Constr. e Decoração",69.55,14.48,876ebe1a
+2026-12-14,magic,2,RIAA3,GUARARAPES CONFECÇÕES,Têxtil e Vestuário,80.23,5.08,876ebe1a
+2026-12-14,magic,3,CVCB3,CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS SA,Hospedagem e Turismo,35.96,0.63,876ebe1a
+2026-12-14,magic,4,CEAB3,C&A MODAS LTDA,Têxtil e Vestuário,64.04,7.48,876ebe1a
+2026-12-14,magic,5,CURY3,CURY CONSTRUTORA E INCORPORADORA S.A.,"Construção Civil, Mat. Constr. e Decoração",69.58,24.76,876ebe1a
+2026-12-14,magic,6,PLPL3,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,"Construção Civil, Mat. Constr. e Decoração",64.69,4.14,876ebe1a
+2026-12-14,magic,7,DIRR3,DIRECIONAL ENGENHARIA SA,"Construção Civil, Mat. Constr. e Decoração",65.73,8.6,876ebe1a
+2026-12-14,magic,8,SEER3,SER EDUCACIONAL S.A.,Educação,74.09,11.37,876ebe1a
+2026-12-14,magic,9,JHSF3,JHSF,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",83.9,9.62,876ebe1a
+2026-12-14,magic,10,UGPA3,ULTRAPAR PARTICIPAÇÕES SA,Emp. Adm. Part. - Petróleo e Gás,76.94,30.5,876ebe1a
