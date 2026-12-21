@@ -119,3 +119,23 @@ date,strategy,rank,ticker,company,sector,score,price,rules
 2026-12-14,magic,8,SEER3,SER EDUCACIONAL S.A.,Educação,74.09,11.37,876ebe1a
 2026-12-14,magic,9,JHSF3,JHSF,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",83.9,9.62,876ebe1a
 2026-12-14,magic,10,UGPA3,ULTRAPAR PARTICIPAÇÕES SA,Emp. Adm. Part. - Petróleo e Gás,76.94,30.5,876ebe1a
+2026-12-18,composite,1,JHSF3,JHSF,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",84.84,9.49,876ebe1a
+2026-12-18,composite,2,PETR4,PETROBRAS,Petróleo e Gás,82.71,40.69,876ebe1a
+2026-12-18,composite,3,RIAA3,GUARARAPES CONFECÇÕES,Têxtil e Vestuário,79.2,5.21,876ebe1a
+2026-12-18,composite,4,UGPA3,ULTRAPAR PARTICIPAÇÕES SA,Emp. Adm. Part. - Petróleo e Gás,76.85,31.55,876ebe1a
+2026-12-18,composite,5,ALLD3,ALLIED TECNOLOGIA S.A.,Comércio (Atacado e Varejo),76.35,7.6,876ebe1a
+2026-12-18,composite,6,RECV3,PETRORECÔNCAVO S.A.,Emp. Adm. Part. - Petróleo e Gás,72.87,9.44,876ebe1a
+2026-12-18,composite,7,SEER3,SER EDUCACIONAL S.A.,Educação,71.93,11.6,876ebe1a
+2026-12-18,composite,8,MLAS3,GRUPO MULTILASER S.A.,Comunicação e Informática,71.46,2.12,876ebe1a
+2026-12-18,composite,9,ALOS3,ALLOS S.A.,Emp. Adm. Part. - Comércio (Atacado e Varejo),71.08,27.17,876ebe1a
+2026-12-18,composite,10,LOGG3,LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES S.A.,"Construção Civil, Mat. Constr. e Decoração",70.36,19.29,876ebe1a
+2026-12-18,magic,1,TEND3,CONSTRUTORA TENDA S/A,"Construção Civil, Mat. Constr. e Decoração",67.58,15.8,876ebe1a
+2026-12-18,magic,2,RIAA3,GUARARAPES CONFECÇÕES,Têxtil e Vestuário,79.2,5.21,876ebe1a
+2026-12-18,magic,3,CVCB3,CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS SA,Hospedagem e Turismo,36.43,0.61,876ebe1a
+2026-12-18,magic,4,CEAB3,C&A MODAS LTDA,Têxtil e Vestuário,64.32,7.84,876ebe1a
+2026-12-18,magic,5,PLPL3,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,"Construção Civil, Mat. Constr. e Decoração",64.69,4.28,876ebe1a
+2026-12-18,magic,6,CURY3,CURY CONSTRUTORA E INCORPORADORA S.A.,"Construção Civil, Mat. Constr. e Decoração",64.51,26.52,876ebe1a
+2026-12-18,magic,7,DIRR3,DIRECIONAL ENGENHARIA SA,"Construção Civil, Mat. Constr. e Decoração",43.08,9.34,876ebe1a
+2026-12-18,magic,8,SEER3,SER EDUCACIONAL S.A.,Educação,71.93,11.6,876ebe1a
+2026-12-18,magic,9,JHSF3,JHSF,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",84.84,9.49,876ebe1a
+2026-12-18,magic,10,UGPA3,ULTRAPAR PARTICIPAÇÕES SA,Emp. Adm. Part. - Petróleo e Gás,76.85,31.55,876ebe1a
