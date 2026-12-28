@@ -139,3 +139,23 @@ date,strategy,rank,ticker,company,sector,score,price,rules
 2026-12-18,magic,8,SEER3,SER EDUCACIONAL S.A.,Educação,71.93,11.6,876ebe1a
 2026-12-18,magic,9,JHSF3,JHSF,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",84.84,9.49,876ebe1a
 2026-12-18,magic,10,UGPA3,ULTRAPAR PARTICIPAÇÕES SA,Emp. Adm. Part. - Petróleo e Gás,76.85,31.55,876ebe1a
+2026-12-23,composite,1,JHSF3,JHSF,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",84.56,9.74,876ebe1a
+2026-12-23,composite,2,PETR4,PETROBRAS,Petróleo e Gás,82.33,41.04,876ebe1a
+2026-12-23,composite,3,UGPA3,ULTRAPAR PARTICIPAÇÕES SA,Emp. Adm. Part. - Petróleo e Gás,78.35,31.72,876ebe1a
+2026-12-23,composite,4,ALLD3,ALLIED TECNOLOGIA S.A.,Comércio (Atacado e Varejo),75.5,7.68,876ebe1a
+2026-12-23,composite,5,SEER3,SER EDUCACIONAL S.A.,Educação,74.09,11.89,876ebe1a
+2026-12-23,composite,6,MLAS3,GRUPO MULTILASER S.A.,Comunicação e Informática,73.15,2.13,876ebe1a
+2026-12-23,composite,7,RIAA3,GUARARAPES CONFECÇÕES,Têxtil e Vestuário,73.09,5.26,876ebe1a
+2026-12-23,composite,8,VBBR3,VIBRA ENERGIA S/A,Comércio (Atacado e Varejo),72.96,32.1,876ebe1a
+2026-12-23,composite,9,ALOS3,ALLOS S.A.,Emp. Adm. Part. - Comércio (Atacado e Varejo),71.65,27.25,876ebe1a
+2026-12-23,composite,10,RECV3,PETRORECÔNCAVO S.A.,Emp. Adm. Part. - Petróleo e Gás,71.46,9.95,876ebe1a
+2026-12-23,magic,1,TEND3,CONSTRUTORA TENDA S/A,"Construção Civil, Mat. Constr. e Decoração",68.42,16.07,876ebe1a
+2026-12-23,magic,2,RIAA3,GUARARAPES CONFECÇÕES,Têxtil e Vestuário,73.09,5.26,876ebe1a
+2026-12-23,magic,3,CVCB3,CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS SA,Hospedagem e Turismo,36.62,0.62,876ebe1a
+2026-12-23,magic,4,CEAB3,C&A MODAS LTDA,Têxtil e Vestuário,69.58,7.0,876ebe1a
+2026-12-23,magic,5,PLPL3,PLANO & PLANO DESENVOLVIMENTO IMOBILIÁRIO S.A.,"Construção Civil, Mat. Constr. e Decoração",64.88,4.33,876ebe1a
+2026-12-23,magic,6,CURY3,CURY CONSTRUTORA E INCORPORADORA S.A.,"Construção Civil, Mat. Constr. e Decoração",65.63,26.75,876ebe1a
+2026-12-23,magic,7,DIRR3,DIRECIONAL ENGENHARIA SA,"Construção Civil, Mat. Constr. e Decoração",44.77,9.38,876ebe1a
+2026-12-23,magic,8,SEER3,SER EDUCACIONAL S.A.,Educação,74.09,11.89,876ebe1a
+2026-12-23,magic,9,JHSF3,JHSF,"Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoração",84.56,9.74,876ebe1a
+2026-12-23,magic,10,UGPA3,ULTRAPAR PARTICIPAÇÕES SA,Emp. Adm. Part. - Petróleo e Gás,78.35,31.72,876ebe1a

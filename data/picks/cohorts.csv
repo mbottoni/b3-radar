@@ -6,6 +6,7 @@ date,strategy,rules,names,return,benchmark,hit_rate
 2026-12-07,composite,876ebe1a,10,-0.0078,-0.01,0.4
 2026-12-14,composite,876ebe1a,10,0.039,0.0198,0.9
 2026-12-18,composite,876ebe1a,10,0.0189,0.0147,1.0
+2026-12-23,composite,876ebe1a,10,0.0,0.0,0.0
 2026-11-06,magic,876ebe1a,10,0.0117,-0.0075,0.5
 2026-11-13,magic,876ebe1a,10,-0.0421,-0.0294,0.4
 2026-11-23,magic,876ebe1a,10,0.028,0.0144,0.8
@@ -13,3 +14,4 @@ date,strategy,rules,names,return,benchmark,hit_rate
 2026-12-07,magic,876ebe1a,10,-0.006,-0.01,0.5
 2026-12-14,magic,876ebe1a,10,0.0493,0.0198,0.9
 2026-12-18,magic,876ebe1a,10,0.0125,0.0147,1.0
+2026-12-23,magic,876ebe1a,10,0.0,0.0,0.0
