@@ -1,4 +1,4 @@
 cadence,series,rebalances,cost_per_side,turnover_per_rebalance,turnover_per_year,gross_cagr,net_cagr,cost_per_year
-yearly,composite,15,0.001,0.738854,0.709374,0.0741789,0.0725812,0.00159765
-quarterly,composite_q,59,0.001,0.417983,1.66255,0.0827716,0.0791015,0.00367005
-monthly,composite_m,175,0.001,0.269153,3.21172,0.100001,0.0928811,0.00712035
+yearly,composite,15,0.001,0.738854,0.705533,0.0657087,0.0641322,0.00157648
+quarterly,composite_q,59,0.001,0.417983,1.65355,0.0770165,0.0733857,0.00363081
+monthly,composite_m,176,0.001,0.27084,3.23282,0.0954504,0.088314,0.00713645
